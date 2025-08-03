@@ -1,0 +1,56 @@
+name: handle_task_app_new
+description: "A new Flutter project."
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+
+  # Networking
+  dio: ^5.4.0
+  graphql_flutter: ^5.1.2
+  connectivity_plus: ^5.0.2
+
+  # Local Storage
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  # Models and Serialization
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+
+  # DI
+  get_it: ^7.6.4
+  injectable: ^2.3.2
+
+  # UI
+  go_router: ^12.1.3
+
+  # Utils
+  equatable: ^2.0.5
+  dartz: ^0.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Code Generation
+  build_runner: ^2.4.7
+  freezed: ^2.4.6
+  json_serializable: ^6.7.1
+  injectable_generator: ^2.4.1
+
+  # Testing
+  mockito: ^5.4.2
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
